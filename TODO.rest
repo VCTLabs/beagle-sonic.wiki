@@ -3,7 +3,16 @@ TODO list for capture software
 
 For TX and prudaq_capture:
 
+* for now use PRU output (no PWM yet)
+* document current "duty cycle" and "period"
+
+  - compare to Maxq and Murata documentation (eg, maxq has 45% duty cycle)
+  - add comments/parameters to match documented pulse characteristics
+
 * switch from 20 kHz to 40 kHz
+
+  - Maxq and Murata MA40S4R assume 40 kHz nominal
+
 * add defined TX burst sequence
 
   - do N short burts on alternate axes
