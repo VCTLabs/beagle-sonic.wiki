@@ -34,4 +34,12 @@ As seen in Figure 3 it looks much better with GND1 connected to beaglebone GND.
 
    Figure 3. Logic Analyzer P8_42 Capture results	(with GND1 connected)
 
+This is an early hacked up Fritzing breadboard diagram of one-axis test setup
+(without proper MAXQ 7667 TX and RX boards or "curvy" lines).
+
+.. figure:: images/PRUDAQBase_Sketch_bb.png
+   :align: center
+
+   Figure 4. Preliminary Test Configuration Wiring Diagram
+
 
